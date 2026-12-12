@@ -5,6 +5,7 @@
   {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
   {% if page.sidebar %}
     {% for s in page.sidebar %}
+      {% if s.end_date %}<div data-hide-after="{{ s.end_date | date: '%Y-%m-%d' }}">{% endif %}
       {% if s.image %}
         <img src=
         {% if s.image contains "://" %}
@@ -16,10 +17,19 @@
       {% endif %}
       {% if s.title %}<h3>{{ s.title }}</h3>{% endif %}
       {% if s.text %}{{ s.text | markdownify }}{% endif %}
+      {% if s.end_date %}</div>{% endif %}
     {% endfor %}
     {% if page.sidebar.nav %}
       {% include nav_list nav=page.sidebar.nav %}
     {% endif %}
+    <script>
+      document.querySelectorAll("[data-hide-after]").forEach(function (item) {
+        var endOfDay = new Date(item.getAttribute("data-hide-after") + "T23:59:59");
+        if (Date.now() > endOfDay.getTime()) {
+          item.hidden = true;
+        }
+      });
+    </script>
   {% endif %}
   </div>
 {% endif %}

@@ -2,6 +2,10 @@
 permalink: /
 title: "Research Interests"
 author_profile: true
+sidebar:
+  - title: "Upcoming Travel"
+    text: "**Victoria, Canada**<br>December 16, 2026 – January 8, 2027"
+    end_date: 2027-01-08
 redirect_from: 
   - /about/
   - /about.html
