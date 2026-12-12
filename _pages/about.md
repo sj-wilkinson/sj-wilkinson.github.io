@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-From cosmological simulations to large-scale imaging programmes, from visible wavelengths to radio, the overarching goal of my research is to synthesize interdisciplinary data to understand how galaxies evolve over time. I conduct my research at the University of Victoria as a graduate student working with Dr. Sara Ellison.
+From cosmological simulations to large-scale imaging programmes, from visible wavelengths to radio, the overarching goal of my research is to synthesize interdisciplinary data to understand how galaxies evolve over time. I conduct my research at Queen's University as a post-doctoral fellow working with Dr. Kristine Spekkens and the WALLABY team.
 
 
 Resolved Optical + Millimetre Data with KILOGAS
