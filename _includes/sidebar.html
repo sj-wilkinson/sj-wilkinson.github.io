@@ -22,14 +22,6 @@
     {% if page.sidebar.nav %}
       {% include nav_list nav=page.sidebar.nav %}
     {% endif %}
-    <script>
-      document.querySelectorAll("[data-hide-after]").forEach(function (item) {
-        var endOfDay = new Date(item.getAttribute("data-hide-after") + "T23:59:59");
-        if (Date.now() > endOfDay.getTime()) {
-          item.hidden = true;
-        }
-      });
-    </script>
   {% endif %}
   </div>
 {% endif %}
